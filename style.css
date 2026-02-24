@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+}
+
+header {
+    background: #111;
+    color: gold;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a, nav button {
+    text-decoration: none;
+    color: gold;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right, #000, #333);
+    color: gold;
+}
+
+.hero button {
+    padding: 12px 25px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.products {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.product-card {
+    display: inline-block;
+    background: white;
+    margin: 15px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.product-card button {
+    margin-top: 10px;
+    padding: 10px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+}
+
+.about, .contact {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.contact form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact input, .contact textarea {
+    padding: 10px;
+}
+
+footer {
+    background: #111;
+    color: gold;
+    text-align: center;
+    padding: 15px;
+}

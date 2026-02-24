@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>H.A Jewellery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>H.A Jewellery</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#products">Collections</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Elegant & Luxury Jewellery</h2>
+    <p>Shine with Confidence ✨</p>
+    <button onclick="scrollToProducts()">Shop Now</button>
+</section>
+
+<section id="products" class="products">
+    <h2>Our Collection</h2>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/250" alt="Ring">
+        <h3>Gold Ring</h3>
+        <p>$120</p>
+        <button onclick="addToCart('Gold Ring', 120)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/250" alt="Necklace">
+        <h3>Diamond Necklace</h3>
+        <p>$350</p>
+        <button onclick="addToCart('Diamond Necklace', 350)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/250" alt="Bracelet">
+        <h3>Silver Bracelet</h3>
+        <p>$90</p>
+        <button onclick="addToCart('Silver Bracelet', 90)">Add to Cart</button>
+    </div>
+
+</section>
+
+<section id="about" class="about">
+    <h2>About H.A Jewellery</h2>
+    <p>We provide premium quality jewellery designed with elegance and perfection.</p>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 H.A Jewellery | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
