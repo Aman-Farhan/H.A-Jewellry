@@ -16,3 +16,12 @@ function submitForm(event) {
     event.preventDefault();
     alert("Thank you for contacting H.A Jewellery!");
 }
+
+function showSection(section) {
+  document.getElementById("product-card").classList.add("hidden");
+  document.getElementById("cart").classList.add("hidden");
+
+  document.getElementById(section).classList.remove("hidden");
+
+  if (section === "cart") loadCart();
+}
